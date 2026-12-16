@@ -1,4 +1,70 @@
-## Hi there 👋
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,25,ff007f,7000ff&height=180&section=header&text=Sudarshan%20Baral&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=BCT%20Undergrad%20%7C%20IOE%20Paschimanchal%20Campus%20%7C%20Pokhara&descAlignY=60" width="100%" />
+</div>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1500&color=FF007F&center=true&vCenter=true&width=550&lines=Computer+Engineering+Student+%40+IOE+WRC;Exploring+AI%2FML+%26+Data+Science;Full-Stack+Web+%26+Cloud+Enthusiast;Astronomy+%26+Astrophysics+Enthusiast" alt="Typing SVG" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Location-Pokhara%2C%20Nepal-ff007f?style=flat-square" />
+  <img src="https://img.shields.io/badge/Department-BCT%20(IOE%20WRC)-7000ff?style=flat-square" />
+  <img src="https://img.shields.io/badge/Focus-AI%2FML%20%26%20Web-00f0ff?style=flat-square" />
+</p>
+
+---
+
+### About Me
+
+Hey, I'm **Sudarshan Baral**, an undergraduate **Computer Engineering (BCT)** student at **IOE Paschimanchal Campus (WRC)** in Pokhara.
+
+I spend most of my time learning how backend systems work, writing code in C, C++, Python, and JavaScript, and diving deeper into Data Science. Outside of programming, I have a strong interest in astronomy and astrophysics.
+
+- **Current Focus:** Strengthening fundamentals in Data Science
+- **Interests:** Backend architecture, automation, astronomy
+- **Ask me about:** C/C++, Python, JavaScript, Node.js
+
+---
+
+### Tech Stack & Tools
+
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=c,cpp,python,js,nodejs,express,mongodb,git,github,vscode,linux,aws,figma,postman" />
+  </a>
+</p>
+
+---
+
+### Coding Activity & Metrics
+
+<p align="center">
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=Ramu33445&show_icons=true&theme=synthwave&hide_border=true&title_color=ff007f&icon_color=00f0ff&text_color=e2e8f0" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ramu33445&layout=compact&theme=synthwave&hide_border=true&title_color=ff007f&text_color=e2e8f0" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Ramu33445&theme=synthwave&hide_border=true&ring=ff007f&fire=00f0ff" alt="GitHub Streak" />
+</p>
+
+---
+
+### Connect
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/sudarshanbrl" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-sudarshanbrl-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:baralsudarsan51@gmail.com">
+    <img src="https://img.shields.io/badge/Email-baralsudarsan51%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <i>"Somewhere, something incredible is waiting to be known." — Carl Sagan</i>
+</p>
 
 <!--
 **Ramu33445/Ramu33445** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
